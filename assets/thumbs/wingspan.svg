@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" role="img" aria-labelledby="title desc">
+  <title id="title">Wingspan</title>
+  <desc id="desc">An engine-building board game about attracting birds to habitats.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e2040"/>
+      <stop offset="1" stop-color="#0b1730"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0" stop-color="#1d3d63" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#0b1730" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf5e8"/>
+      <stop offset="1" stop-color="#e6dcc6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="260" rx="20" fill="url(#bg)"/>
+  <rect width="400" height="260" rx="20" fill="url(#glow)"/>
+  <rect x="4" y="4" width="392" height="252" rx="17" fill="none" stroke="#e8c46a" stroke-opacity="0.28" stroke-width="1.5"/>
+
+  <!-- Three overlapping bird cards -->
+  <g transform="rotate(-15 128 142)">
+    <rect x="92" y="96" width="72" height="98" rx="8" fill="url(#cardBody)" stroke="#0a1526" stroke-width="1.5"/>
+    <path d="M92 104a8 8 0 0 1 8-8h56a8 8 0 0 1 8 8v14H92z" fill="#2f6b4f"/>
+  </g>
+  <g transform="rotate(15 272 142)">
+    <rect x="236" y="96" width="72" height="98" rx="8" fill="url(#cardBody)" stroke="#0a1526" stroke-width="1.5"/>
+    <path d="M236 104a8 8 0 0 1 8-8h56a8 8 0 0 1 8 8v14h-72z" fill="#2f6b4f"/>
+  </g>
+  <g>
+    <rect x="160" y="88" width="80" height="108" rx="9" fill="url(#cardBody)" stroke="#0a1526" stroke-width="1.5"/>
+    <path d="M160 97a9 9 0 0 1 9-9h62a9 9 0 0 1 9 9v15h-80z" fill="#35785a"/>
+    <circle cx="173" cy="101" r="2.5" fill="#e8c46a"/>
+    <rect x="182" y="98.5" width="28" height="4" rx="2" fill="#e8c46a" opacity="0.85"/>
+  </g>
+
+  <!-- Central bird silhouette -->
+  <g>
+    <polygon points="132,168 94,184 103,202 148,188" fill="#e8c46a"/>
+    <ellipse cx="192" cy="162" rx="59" ry="42" fill="#f3ecdd"/>
+    <circle cx="241" cy="127" r="24" fill="#f3ecdd"/>
+    <polygon points="258,118 292,131 260,140" fill="#e8c46a"/>
+    <polygon points="152,148 234,168 180,197" fill="#e8c46a"/>
+    <polygon points="152,148 234,168 198,176" fill="#c79a45"/>
+    <circle cx="248" cy="121" r="4" fill="#0b1730"/>
+    <circle cx="249" cy="120" r="1.4" fill="#f3ecdd"/>
+  </g>
+
+  <!-- Gold egg -->
+  <ellipse cx="170" cy="216" rx="13" ry="16" fill="#e8c46a"/>
+  <ellipse cx="166" cy="210" rx="4.5" ry="5.5" fill="#fbf5e8" opacity="0.7"/>
+
+  <!-- Title and subtitle -->
+  <text x="200" y="42" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="32" font-weight="700" fill="#f3ecdd" letter-spacing="0.5">Wingspan</text>
+  <text x="200" y="61" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#8fb3d9" letter-spacing="1.6">Engine builder</text>
+
+  <!-- Emoji glyphs -->
+  <g font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" font-size="17" text-anchor="middle">
+    <text x="112" y="242">🐦</text>
+    <text x="144" y="242">🌲</text>
+    <text x="176" y="242">🌾</text>
+    <text x="208" y="242">💧</text>
+    <text x="240" y="242">🥚</text>
+    <text x="272" y="242">🎲</text>
+  </g>
+</svg>

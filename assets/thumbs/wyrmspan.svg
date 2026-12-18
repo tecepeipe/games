@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" role="img" aria-labelledby="title desc">
+  <title id="title">Wyrmspan</title>
+  <desc id="desc">A dragon sanctuary game about excavating caves and enticing dragons.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a1233"/>
+      <stop offset="1" stop-color="#120818"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="55%">
+      <stop offset="0" stop-color="#6b2d6e" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#120818" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cave" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b2530"/>
+      <stop offset="1" stop-color="#1b0f16"/>
+    </linearGradient>
+    <linearGradient id="rock" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5a3b4a"/>
+      <stop offset="1" stop-color="#2c1a24"/>
+    </linearGradient>
+    <radialGradient id="amber" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffd580"/>
+      <stop offset="0.65" stop-color="#f0a93b"/>
+      <stop offset="1" stop-color="#8a4b12"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="400" height="260" rx="20" fill="url(#bg)"/>
+  <rect width="400" height="260" rx="20" fill="url(#glow)"/>
+  <rect x="4" y="4" width="392" height="252" rx="17" fill="none" stroke="#e8c46a" stroke-opacity="0.3" stroke-width="1.5"/>
+
+  <!-- Cavern arch -->
+  <path d="M118 206c0-58 34-98 82-98s82 40 82 98z" fill="url(#cave)"/>
+  <path d="M132 206c0-48 30-82 68-82s68 34 68 82" fill="none" stroke="url(#rock)" stroke-width="9" stroke-linecap="round" opacity="0.9"/>
+
+  <!-- Stalactites -->
+  <g fill="#5a3b4a">
+    <polygon points="158,122 166,146 174,120"/>
+    <polygon points="190,110 198,142 208,110"/>
+    <polygon points="228,116 236,142 244,122"/>
+  </g>
+
+  <!-- Treasure glow in cave -->
+  <ellipse cx="200" cy="192" rx="46" ry="16" fill="#f0a93b" opacity="0.28"/>
+  <ellipse cx="200" cy="188" rx="26" ry="11" fill="url(#amber)" opacity="0.9"/>
+
+  <!-- Dragon silhouette -->
+  <g>
+    <path d="M150 180c14-30 46-52 86-50 20 1 36 10 46 24-10-2-18 0-24 6 8 6 10 16 8 26-8-10-18-14-28-12-14 4-24 16-30 30-10-4-18-12-22-22-12 4-26 4-36-2z" fill="#f3ecdd"/>
+    <path d="M150 180c14-30 46-52 86-50 20 1 36 10 46 24-6-1-12-1-17 1 4 8 2 16-3 23-8-10-20-14-32-11-16 4-28 17-34 32-10-4-18-12-22-22-9 3-17 3-24 3z" fill="#e8c46a" opacity="0.85"/>
+    <path d="M236 106l10-22 8 20 14-14-2 24z" fill="#e8c46a"/>
+    <path d="M140 172l-26-8 18 16-22 8 30 6z" fill="#e8c46a"/>
+    <circle cx="246" cy="136" r="3.4" fill="#2a1233"/>
+    <circle cx="247" cy="135" r="1.1" fill="#fff7e6"/>
+    <path d="M270 150c14 2 24 10 30 20-10-4-18-6-28-6z" fill="#f0a93b" opacity="0.7"/>
+  </g>
+
+  <!-- Upward dragon silhouette leaping over the arch -->
+  <path d="M118 158c-18-8-30-26-30-48 10 10 22 16 36 18 2-16 10-30 24-40-4 14-2 26 6 36 12-8 26-10 40-6-12 6-20 16-24 28-10-2-20 0-28 6-8 6-16 10-24 6z" fill="#e8c46a" opacity="0.92"/>
+  <circle cx="138" cy="120" r="2.6" fill="#2a1233"/>
+
+  <!-- Small dragon silhouette on the right -->
+  <path d="M286 178c10-16 28-26 52-24 12 1 22 6 28 14-6-1-12 0-16 4 5 4 7 10 6 16-6-6-12-8-18-7-9 3-15 10-19 19-7-3-12-8-14-14-8 2-14 2-19-2z" fill="#f3ecdd" opacity="0.88"/>
+  <circle cx="338" cy="162" r="2.2" fill="#2a1233"/>
+
+  <!-- Gold coins -->
+  <g fill="#e8c46a">
+    <ellipse cx="176" cy="208" rx="8" ry="3"/>
+    <ellipse cx="192" cy="212" rx="9" ry="3.2"/>
+    <ellipse cx="212" cy="208" rx="8" ry="3"/>
+    <ellipse cx="226" cy="212" rx="7" ry="2.8"/>
+  </g>
+
+  <!-- Title and subtitle -->
+  <text x="200" y="42" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="32" font-weight="700" fill="#f3ecdd" letter-spacing="0.5">Wyrmspan</text>
+  <text x="200" y="61" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#e8c46a" letter-spacing="1.6">Dragon sanctuary</text>
+
+  <!-- Emoji glyphs -->
+  <g font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif" font-size="16" text-anchor="middle">
+    <text x="104" y="244">🐉</text>
+    <text x="136" y="244">🕳️</text>
+    <text x="168" y="244">💎</text>
+    <text x="200" y="244">🏕️</text>
+    <text x="232" y="244">🕯️</text>
+    <text x="264" y="244">✨</text>
+    <text x="296" y="244">🎲</text>
+  </g>
+</svg>
